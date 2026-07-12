@@ -1,4 +1,4 @@
-# 📈 AI Quant Trader (DEPI Graduation Project)
+# 📈 Overnight Direction Prediction for Chip Stocks (DEPI Graduation Project)
 
 ![Project Status](https://img.shields.io/badge/Status-Active-success)
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
@@ -8,7 +8,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED)
 
 ## 📖 Overview
-The **AI Quant Trader** is an advanced machine learning-driven algorithmic trading system built for the DEPI (Digital Egypt Pioneers Initiative) Graduation Project. 
+The **Overnight Direction Prediction for Chip Stocks** is an advanced machine learning-driven algorithmic trading system built for the DEPI (Digital Egypt Pioneers Initiative) Graduation Project. 
 
 It predicts the **Next Open Direction** (Up/Down) for major semiconductor stocks (`NVDA`, `AMD`, `INTC`). Unlike traditional models that rely solely on numerical price data, this system integrates **Real-time News Sentiment Analysis** using Google's Gemini LLM with an advanced **Long Short-Term Memory (LSTM)** neural network.
 
