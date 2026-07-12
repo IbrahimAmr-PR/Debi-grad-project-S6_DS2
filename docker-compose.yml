@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: ibrahimamr/ai_trader_backend:latest
+    container_name: ai_trader_backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./AI_Trader_System/data:/app/AI_Trader_System/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    # You might want to add your API keys here if needed
+    # - GEMINI_API_KEY=your_key
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    image: ibrahimamr/ai_trader_frontend:latest
+    container_name: ai_trader_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend

@@ -1,0 +1,31 @@
+{
+  "target": "target_next_open_direction",
+  "model_type": "LSTM",
+  "features": [
+    "day_of_week_cos",
+    "day_of_week_sin",
+    "economic_score_lag1",
+    "political_score",
+    "technical_score_std7d",
+    "economic_score_abs",
+    "technical_score_x_volatility",
+    "economic_score_std7d",
+    "technical_score_shock",
+    "political_score_roll7d",
+    "month_cos",
+    "technical_score_roll3d",
+    "relative_volume",
+    "technical_score_lag1",
+    "bb_std",
+    "political_score_lag1",
+    "overnight_gap",
+    "political_score_std7d",
+    "political_score_x_rsi",
+    "political_score_roll3d"
+  ],
+  "sequence_length": 60,
+  "metrics": {
+    "accuracy": 0.5559006211180124,
+    "baseline": 0.5051366459627329
+  }
+}

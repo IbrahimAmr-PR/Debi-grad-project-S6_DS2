@@ -1,0 +1,31 @@
+{
+  "target": "target_next_intraday_direction",
+  "model_type": "LSTM",
+  "features": [
+    "day_of_month_sin",
+    "political_score_lag2",
+    "month_sin",
+    "economic_score_vs_sector",
+    "day_of_week_cos",
+    "day_of_month_cos",
+    "day_of_week_sin",
+    "relative_volume",
+    "overnight_gap",
+    "economic_score_std7d",
+    "economic_score_roll7d",
+    "technical_score_lag1",
+    "political_score_x_rsi",
+    "technical_score_shock",
+    "technical_score",
+    "price_to_sma_5d",
+    "economic_score",
+    "political_score",
+    "economic_score_x_volatility",
+    "volume_pct_change"
+  ],
+  "sequence_length": 60,
+  "metrics": {
+    "accuracy": 0.4720496894409938,
+    "baseline": 0.5093167701863354
+  }
+}
